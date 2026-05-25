@@ -1,0 +1,12 @@
+[project]
+name = "dev-scale-day-9"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "greenlet>=3.5.1",
+    "openai-agents[any-llm,sqlalchemy]>=0.17.3",
+    "pymupdf>=1.27.2.3",
+    "python-dotenv>=1.2.2",
+    "sqlmodel>=0.0.38",
+]
